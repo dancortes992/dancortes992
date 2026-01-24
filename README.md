@@ -1,4 +1,4 @@
-## Hi there and welcome, I'm Daniel Cortes👋
+## Hello and welcome, I'm Daniel Cortes👋
 
 <!--
 **dancortes992/dancortes992** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
