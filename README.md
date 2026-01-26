@@ -16,6 +16,5 @@ El Paso Texas based Data Scientist, passionate about software and technology. Hi
 ### [Sentiment Analysis - BERT](https://github.com/dancortes992/Sentiment-analysis-using-Hugging-Face-Transformer)
 This a NLP project tasked with classification of "tweet" Kaggle dataset, as well as "song lyrics" datasets using Hugging Face transformers. This projects compares pretrained BERT models that have classified text to sentiments for user data analysis.
 
-### Technical Projects Portfolio
-
-## Tools and Software Managed
+### [Technical Projects Portfolio](https://github.com/dancortes992/Technical-Projects-Portfolio)
+Repository containing projects bot personal and as part of the data science practicum bootcamp.
