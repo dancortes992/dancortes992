@@ -9,5 +9,5 @@ El Paso Texas based Data Scientist, passionate about software and technology. Hi
 - 🔭 I’m currently working on expanding my portfolio and searching for a position in Data.
 - 👯 I’m looking to collaborate on projects involving machine learning or data analysis.
 - 📊 Eager to learn about innovations and developments in the field of Data Science.
-- 💬 Ask me about Data Science, music, film, outdoor  
+- 💬 Ask me about Data Science, music, film, camping, bouldering.
 
